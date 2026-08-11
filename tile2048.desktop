@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=2048
+Comment=Slide and merge tiles to reach 2048
+Exec=__HOME__/.local/bin/tile2048
+Icon=tile2048
+Terminal=false
+Categories=Game;LogicGame;
+StartupWMClass=2048

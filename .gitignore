@@ -1,0 +1,16 @@
+# Cargo build artifacts — never commit these, they're regenerated from
+/target/
+# Editor/IDE cruft
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS cruft
+.DS_Store
+
+*.pkg.tar.zst
+*.pkg.tar.xz
+
+# project folder rather than the real ~/.local/share path
+highscore.txt
